@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#153e55" stroke-width="2.7" stroke-linecap="round">
+  <path fill="#fff9ed" d="M39 35Q48 -23 58 34Q59 37 63 36Q121 26 69 55Q66 57 68 61Q96 115 52 72Q49 69 46 72Q3 115 31 61Q33 57 30 55Q-22 26 35 36Q39 37 39 35Z"/>
+  <path d="M49 45V17M54 49L82 41M52 55L70 80M46 55L27 80M43 49L16 41"/>
+  <g id="bean"><ellipse cx="23" cy="21" rx="4" ry="8" transform="rotate(-40 23 21)"/><path d="M18 15C25 16 21 24 28 27"/></g>
+  <use href="#bean" transform="rotate(72 49 53)"/><use href="#bean" transform="rotate(144 49 53)"/><use href="#bean" transform="rotate(216 49 53)"/><use href="#bean" transform="rotate(288 49 53)"/>
+</svg>

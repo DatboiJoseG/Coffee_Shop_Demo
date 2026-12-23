@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff9ef">
+  <title>One Love Coffee N’ Bistro | Ciudad de Panamá</title>
+  <meta name="description" content="Café 100% panameño, desayunos y brunch en Vía España. Explora el menú de One Love Coffee N’ Bistro y visita nuestro local en PH Park Square.">
+  <link rel="icon" href="assets/star.svg">
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5 9-8 12C9 19 4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.9"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="insta" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.6"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.6" cy="6.5" r="1.25" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M3.8 17.2a9.8 9.8 0 1 1 3.5 3.3L2 22Z"/><path fill="currentColor" stroke="none" d="M9.5 6.9c-.3-.7-.6-.7-1.2-.7-.3 0-.7.1-1 .5-.4.4-1.2 1.3-1.2 2.8 0 1.6 1.3 3.2 1.5 3.5.2.2 2.4 3.8 6.2 5 2.8.8 4.1-.9 4.2-1.9.2-.9.1-1.1-.3-1.3l-2.4-1.2c-.4-.2-.6-.2-.9.2l-1 1.2c-.2.3-.4.3-.8.1a9.6 9.6 0 0 1-3.7-3.4c-.2-.4 0-.6.2-.8l.9-1.2c.1-.3.1-.5-.1-.8Z"/></symbol>
+    <symbol id="wave" viewBox="0 0 44 12"><path d="M1 7Q6 1 12 6T23 6T34 6Q39 10 43 5"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#inicio" aria-label="One Love Coffee N’ Bistro">
+        <span>One<img src="assets/star.svg" alt="" width="41" height="41">Love</span>
+        <small>Coffee N’ Bistro</small>
+      </a>
+      <nav id="nav" aria-label="Principal" data-label="Main">
+        <a href="#inicio" aria-current="location" data-en="Home">Inicio</a>
+        <a href="#menu" data-en="Menu">Menú</a>
+        <a href="#nosotros" data-en="About us">Nosotros</a>
+        <a href="#visitanos" data-en="Visit us">Visítanos</a>
+      </nav>
+      <div class="actions">
+        <div class="languages">
+          <button lang="es" aria-label="Español" aria-pressed="true">ES</button>
+          <span aria-hidden="true">/</span>
+          <button lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <a class="button navy contact" href="https://api.whatsapp.com/send?phone=50769513366" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg class="icon"><use href="#wa"/></svg><span>WhatsApp</span>
+        </a>
+        <button id="toggle" aria-expanded="false" aria-controls="nav" aria-label="Navegación" data-label="Navigation"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-label="One Love Coffee N’ Bistro">
+      <div class="slides">
+        <img class="current" src="assets/one-love-coffee.jpg" alt="Taza de café de One Love con una galleta y un mensaje que dice «Necesitas un café»" data-alt="One Love coffee cup with a biscuit and a note that reads “Necesitas un café”" fetchpriority="high">
+        <img src="assets/acai.jpg" alt="Bowl de açaí con fresas, guineo, granola y chispas de chocolate" data-alt="Açaí bowl with strawberries, banana, granola and chocolate chips" aria-hidden="true" fetchpriority="low">
+        <img src="assets/iced-coffee.jpg" alt="Café con leche y hielo junto a un arreglo navideño" data-alt="Iced coffee with milk next to a Christmas arrangement" aria-hidden="true" fetchpriority="low">
+      </div>
+      <div class="wrap hero-inner">
+        <div class="copy">
+          <p class="eyebrow">
+            <svg viewBox="0 0 52 34" aria-hidden="true" class="sun">
+              <path d="M14 22a12 12 0 0 1 24 0M26 1v5M5 21H1m50 0h-4M11 6l4 4m22 0 4-4M6 13l4 2m32 0 4-2"/>
+              <path d="M3 25q5-4 11 0t12 0 12 0 11 0M10 31q4-3 9 0t10 0 11 0"/>
+            </svg>
+            <span data-en="Panama City">Ciudad de Panamá</span>
+          </p>
+          <h1><span data-en="Coffee, brunch">Café, brunch</span><br><span data-en="&amp;">y</span> <em data-en="ocean love.">amor al mar.</em></h1>
+          <p class="intro" data-en="100% Panamanian coffee and unhurried breakfasts in the heart of Vía España.">Café 100% panameño y desayunos sin prisa en el corazón de Vía España.</p>
+          <div class="buttons">
+            <a class="button cream" href="#menu"><span data-en="View menu">Ver menú</span><svg class="icon"><use href="#arrow"/></svg></a>
+            <a class="button outline" href="https://maps.google.com/?q=9.000256,-79.517441" target="_blank" rel="noopener"><svg class="icon"><use href="#pin"/></svg><span data-en="Directions">Cómo llegar</span></a>
+          </div>
+        </div>
+        <div class="controls">
+          <button aria-label="Foto anterior" data-label="Previous photo"><svg class="icon back"><use href="#arrow"/></svg></button>
+          <button aria-label="Siguiente foto" data-label="Next photo"><svg class="icon"><use href="#arrow"/></svg></button>
+          <div class="counter" aria-hidden="true"><span id="number">01</span><div class="track"></div>03</div>
+          <span class="sr-only" role="status" id="slide-caption"></span>
+        </div>
+      </div>
+      <svg class="shore" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 25Q110 0 255 26T545 28T835 24T1130 27T1440 19V60H0Z"/>
+      </svg>
+      <svg class="seal" viewBox="0 0 140 140" aria-hidden="true">
+        <defs>
+          <path id="top-arc" d="M22 70a48 48 0 1 1 96 0"/>
+          <path id="bottom-arc" d="M13 70a57 57 0 0 0 114 0"/>
+        </defs>
+        <circle cx="70" cy="70" r="69" fill="currentColor"/>
+        <circle cx="70" cy="70" r="64" stroke="var(--cream)" fill="none"/>
+        <text><textPath href="#top-arc" startOffset="50%">CAFÉ 100%</textPath></text>
+        <text><textPath href="#bottom-arc" startOffset="50%">PANAMEÑO</textPath></text>
+        <g stroke="var(--cream)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <path d="M42 61q22 8 51-1-1 31-25 32-24 0-26-31ZM93 65c21-12 15 15-4 13M39 89q27 16 61-1M60 54c8-7-5-9 2-16M70 54c9-8-6-11 3-20M81 53c6-6-4-8 2-14"/>
+          <path d="M67 77c-9-14-19 1 0 9 18-10 9-22 0-9Z" fill="var(--cream)" stroke="none"/>
+          <path d="M12 70l6-2 2-6 2 6 6 2-6 2-2 6-2-6ZM112 70l6-2 2-6 2 6 6 2-6 2-2 6-2-6Z" fill="var(--cream)" stroke="none"/>
+        </g>
+      </svg>
+    </section>
+
+    <section id="menu" class="menu wrap">
+      <h2><svg class="icon"><use href="#wave"/></svg><span data-en="Our menu">Nuestro menú</span><svg class="icon"><use href="#wave"/></svg></h2>
+      <div class="filters" role="group" aria-label="Categorías" data-label="Categories">
+        <button aria-pressed="true" data-en="Coffee">Café</button>
+        <button aria-pressed="false" data-en="Breakfast">Desayunos</button>
+        <button aria-pressed="false">Brunch</button>
+        <button aria-pressed="false" data-en="Cold drinks">Bebidas frías</button>
+      </div>
+      <ul id="items" aria-live="polite"></ul>
+      <a id="full-menu" class="button navy" href="https://drive.google.com/file/d/1Na8FqaUMOKvt3Xb4ELHxOr5w0YZvSCet/view?usp=drive_link" target="_blank" rel="noopener"><span data-en="View full menu">Ver menú completo</span><svg class="icon external"><use href="#arrow"/></svg></a>
+    </section>
+
+    <section id="nosotros">
+      <div class="wrap about">
+        <img src="assets/takeaway.jpg" alt="Dos cafés para llevar de One Love, uno con el mensaje «No te olvides de ser feliz»" data-alt="Two One Love takeaway coffees, one with a handwritten reminder to be happy" loading="lazy" width="360" height="640">
+        <div>
+          <p class="eyebrow" data-en="About us">Nosotros</p>
+          <h2 data-en="United by a love of the sea">Unidos por el amor al mar</h2>
+          <p data-en="Look for the starfish on your cup. It’s a little piece of the sea we bring to Vía España, where we serve 100% Panamanian coffee.">Busca la estrella de mar en tu taza. Es el pedacito de mar que trajimos a Vía España, donde servimos café 100% panameño.</p>
+          <p data-en="Come in for a quick espresso or settle in for brunch with friends. Your dog is welcome too.">Pasa por un espresso o quédate a compartir un brunch con amigos. Tu perro también es bienvenido.</p>
+          <a class="social" href="https://www.instagram.com/onelove.panama/" target="_blank" rel="noopener"><svg class="icon"><use href="#insta"/></svg>@onelove.panama</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="visitanos">
+      <div class="wrap visit">
+        <div>
+          <h2 data-en="Visit us">Visítanos</h2>
+          <a class="button cream" href="https://maps.google.com/?q=9.000256,-79.517441" target="_blank" rel="noopener"><span data-en="Get directions">Cómo llegar</span><svg class="icon external"><use href="#arrow"/></svg></a>
+        </div>
+        <div>
+          <h3><svg class="icon"><use href="#pin"/></svg><span data-en="Location">Ubicación</span></h3>
+          <address>PH Park Square, Local 7<br>Vía España, <span data-en="Panama City">Ciudad de Panamá</span></address>
+          <a class="social" href="https://api.whatsapp.com/send?phone=50769513366" target="_blank" rel="noopener"><svg class="icon"><use href="#wa"/></svg>+507 6951-3366</a>
+        </div>
+        <div>
+          <h3><svg class="icon"><use href="#clock"/></svg><span data-en="Hours">Horario</span></h3>
+          <dl>
+            <div><dt data-en="Mon – Fri">Lun – Vie</dt><dd>8:00 am – 7:00 pm</dd></div>
+            <div><dt data-en="Saturday">Sábado</dt><dd>8:00 am – 7:30 pm</dd></div>
+            <div><dt data-en="Sunday">Domingo</dt><dd data-en="Closed">Cerrado</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© One Love Coffee N’ Bistro<a href="#inicio"><span data-en="Back to top">Volver arriba</span><svg class="icon"><use href="#arrow"/></svg></a></div></footer>
+</body>
+</html>
